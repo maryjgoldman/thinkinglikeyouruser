@@ -1,6 +1,7 @@
 # Before you begin
 
 * While UX can be applied to APIs, CLIs, documentation, and AI chatbots, this resource focuses primarily on GUI tools.&#x20;
+* This resource is written for developers who already have a tool and want to improve it. If you are building a new tool, you can still use much of it. Good places to start are [Thinking like your user](thinking-like-your-user.md) and [Researching your users](researching-your-users/).
 * This resource is neither comprehensive nor thorough. It only covers a few techniques that you can do quickly, with little training.&#x20;
 * The goal of _Thinking Like Your User_ is to help you to create a great interface for your tool using widespread, common conventions. This resource is not designed to help you to create an innovative or ground-breaking interface for your tool.&#x20;
 * Don't expect your first projects to be big and impressive, especially as your time and resources are limited. UX is an iterative process where small improvements gradually lead to bigger changes.
