@@ -66,30 +66,36 @@ Now build what you planned. It's normal for the plan to change once you start co
 
 ### Front page redesign
 
-I started working on a new tool where the home page was a block of text with no call to action. The data input section, which is where the user would begin to use the tool, was halfway down the screen.&#x20;
+**Starting point:** I started working on a new tool where the home page was a block of text with no call to action. The data input section, which is where the user would begin to use the tool, was halfway down the screen.&#x20;
 
-**What I did:** [Basic visual design and design systems.](evaluating-your-tool.md#basic-visual-design-and-design-systems) I focused on rearranging what was already on the screen, with almost no new text or buttons. I moved the data input section up and added some header text to draw attention to it. I also added some visual hierarchy using headers. There was a lot more that I could have proposed, but I kept the refinements simple and easy to understand. Remember: something is better than nothing.
+**What I did:** I used [basic visual design and design systems](evaluating-your-tool.md#basic-visual-design-and-design-systems). I focused on rearranging what was already on the screen, with almost no new text or buttons. I moved the data input section up and added some header text to draw attention to it. I also added some visual hierarchy using headers. There was a lot more that I could have proposed, but I kept the refinements simple and easy to understand.
+
+**How I shared it:** I did not ask permission and did the design quickly. I presented it to the group as a single image as part of a larger meeting. Later the team decided to implement it as is.
 
 **Outcome:** I didn't have metrics set up when I did this project, but metrics you could imagine measuring are a) how many users who go to the front page upload data, especially for new users, or b) how long is it between users arriving and uploading data.
 
-**Organization logistics:** I did not ask permission and did the design quickly. I presented it to the group as a single image as part of a larger meeting. Later the team decided to implement it as is.
+**What I learned:** Something is better than nothing. A small, simple change was easy for the team to accept.
 
 ### Adding dedicated documentation and better error handling before publishing a new tool
 
-A graduate student developed a new tool and asked for feedback from me before they published.&#x20;
+**Starting point:** A graduate student developed a new tool and asked for feedback from me before they published.&#x20;
 
-**What I did:** [Heuristic evaluation.](evaluating-your-tool.md#heuristic-evaluation) I started with thinking more about the user of the tool and what they would be looking for in the tool. I then spent an hour doing a heuristic analysis of the tool.&#x20;
+**What I did:** I did a [heuristic evaluation](evaluating-your-tool.md#heuristic-evaluation). I started with thinking more about the user of the tool and what they would be looking for in the tool. I then spent an hour doing a heuristic analysis of the tool. It turns out the tool didn't have documentation besides a few tips embedded in the interface itself. The tool also lacked error handling beyond the basics.
 
-**Outcome:** It turns out the tool didn't have documentation besides a few tips embedded in the interface itself. The tool also lacked error handling beyond the basics. I presented the report from the heuristic analysis to the graduate student. They took the feedback, made a few changes, and published. There were no metrics since the tool was not yet published.
+**How I shared it:** I presented the report from the heuristic analysis to the graduate student. They spoke about my report to their PI, and the PI ended up doing a heuristic evaluation for another tool.
 
-**Organization logistics:** The graduate student spoke about my report to their PI, and the PI ended up doing a heuristic evaluation for another tool.
+**Outcome:** The graduate student took the feedback, made a few changes, and published. There were no metrics since the tool was not yet published.
+
+**What I learned:** A short review can make a big difference, and it can sometimes spread. The PI started doing reviews on their own.
 
 ### Redundant documentation&#x20;
 
-I was working on a tool where documentation was embedded in the tool across several different pages and was pulled into the tool interface depending on the type of data being viewed. Unfortunately, much of the documentation was redundant, a state that had been reached because of confusion about when it was pulled into the interface.
+**Starting point:** I was working on a tool where documentation was embedded in the tool across several different pages and was pulled into the tool interface depending on the type of data being viewed. Unfortunately, much of the documentation was redundant, a state that had been reached because of confusion about when it was pulled into the interface.
 
-**What I did:** [Content overview](evaluating-your-tool.md#content-overview) on just the documentation that was being pulled for different types of data. I didn't spend as much time thinking like the user for this project, since it was so obviously confusing to the user.
+**What I did:** I did a [content overview](evaluating-your-tool.md#content-overview) on just the documentation that was being pulled for different types of data. I didn't spend as much time thinking like the user for this project, since it was so obviously confusing to the user.
+
+**How I shared it:** Before I started, I shared the idea with my team as a way to make it easier for developers and content managers to keep track of documentation, reducing work for our team.
 
 **Outcome:** Reduced documentation redundancy. No metrics were measured.
 
-**Organization logistics:** I pitched it as a project by saying that it would make it easier for developers and content managers to keep track of documentation, reducing work for our team.
+**What I learned:** Pitching the project as a way to save my team time made it easy to get support.

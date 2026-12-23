@@ -54,6 +54,14 @@ In the end it's less expensive and takes less time to do it right from the begin
 
 ## Mini case studies
 
-Developing mini case studies is a great way to keep track of what you've done, for your manager, your funding agency, and also for yourself. Document what it was before, what did you do, what was the outcome, and what impact your work had. Note interesting things you learned. Offer to share the document with your manager so that they can use it for grant reports and other places.&#x20;
+Writing mini case studies is a great way to keep track of what you've done, for your manager, your funding agency, and also for yourself. For each project, write down:
 
-You may decide to do a lunch presentation or similar on your mini case study so that others in your group can see how UX works and how they might also apply UX methods. This is also a great way to get more folks to join [your UX group](support-yourself.md#start-a-group).
+* **Starting point:** what your tool was like before.
+* **What you did:** the method you used and the changes you made.
+* **How you shared it:** who you told, and when.
+* **Outcome:** what changed, and any metrics that show the impact.
+* **What you learned:** reflections on the project and anything that surprised you or that you would do differently next time.
+
+See the [example first projects](your-first-project.md#example-first-projects) for how this can look. Offer to share the document with your manager so that they can use it for grant reports and other places.&#x20;
+
+You may decide to do a lunch presentation or similar on your mini case study so that others in your group can see how UX works and how they can apply it to their own tools. This is also a great way to get more folks to join [your UX group](support-yourself.md#start-a-group).
