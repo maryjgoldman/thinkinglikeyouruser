@@ -26,12 +26,12 @@ No matter your project, always start with a [value proposition statement](thinki
 
 ## 4. [Evaluate your tool](evaluating-your-tool.md) or [research your users](researching-your-users/)
 
-Pick one thing to try from the list below. Not sure where to start? Try the one marked with ⭐.
+Pick one thing to try from the list below. Not sure where to start? Try a [heuristic evaluation](evaluating-your-tool.md#heuristic-evaluation).
 
 **Evaluate your tool**
 
 * [Content overview](evaluating-your-tool.md#content-overview): map out where text and documentation appear in your interface to find repeated or confusing information.
-* ⭐ [Heuristic evaluation](evaluating-your-tool.md#heuristic-evaluation): check your tool against a list of design best practices.
+* [Heuristic evaluation](evaluating-your-tool.md#heuristic-evaluation) **(good place to start)**: check your tool against a list of design best practices.
 * [Competitive analysis](evaluating-your-tool.md#competitive-analysis): look at similar tools to see what works well and what users expect.
 * [Basic visual design and design systems](evaluating-your-tool.md#basic-visual-design-and-design-systems): fix simple visual problems and make colors, fonts, and layout consistent.
 
