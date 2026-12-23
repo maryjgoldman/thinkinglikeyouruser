@@ -36,7 +36,7 @@ Before you suggest new content, it helps to know what the guide is and isn't try
 ## Style guide
 
 * **Friendly and informal.** Write to the reader as "you." Short sentences and plain language please.
-* **Sentence-case headings.** For example, "Making a design," not "Making a Design."
+* **Sentence-case headings.** For example, "Planning your interface," not "Planning Your Interface."
 * **Guide title.** Write it as _Thinking Like Your User_, in italics.
 * **AI notes.** Advice that depends on current AI tools goes in an info box with the month and year, so readers know how fresh it is:
 
@@ -46,7 +46,7 @@ Before you suggest new content, it helps to know what the guide is and isn't try
   {% endhint %}
   ```
 * **Spelling.** Use "skillset" (one word) and "GitHub" (capital H).
-* **Links.** Link to other pages with relative paths to the `.md` file, such as `[Making a design](making-a-design.md)` or `[Surveys](researching-your-users/researching-your-users-without-talking-to-them.md#surveys)`.
+* **Links.** Link to other pages with relative paths to the `.md` file, such as `[Planning your interface](planning-your-interface.md)` or `[Surveys](researching-your-users/researching-your-users-without-talking-to-them.md#surveys)`.
 
 ## How the repository works
 

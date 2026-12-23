@@ -1,4 +1,4 @@
-# Evaluating where you are
+# Evaluating your tool
 
 Now that you have thought about your user, you can adopt their perspective as you evaluate the tool as it exists today. Especially consider the user's initial experience with the tool, as it is critical for usability yet often the most challenging to get right. While the methods below are particularly effective and engaging when done collaboratively, you can also perform them on your own.
 

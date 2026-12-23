@@ -30,9 +30,9 @@ UX is a research-backed method to improve the usability of software, including s
 
 **2. Evaluate your tool.** Take your users' perspective and bring it to your tool. Try to see the tool through their eyes. Understand where your tool functions well and where it could be improved.
 
-**3. Research your user.** Learn about your user, their needs, their goals, their thinking, through research. This can be done by both talking to them and also without having to talk to them.
+**3. Research your users.** Learn about your users, their needs, their goals, their thinking, through research. This can be done by both talking to them and also without having to talk to them.
 
-**4. Have a design.** Don't start coding and hope for the best. Spend time thinking about what the final product will look like and how it will work for your user. What is the layout? How will the user move through the tool?
+**4. Plan your interface.** Don't start coding and hope for the best. Spend time thinking about what the final product will look like and how it will work for your user. What is the layout? How will the user move through the tool?
 
 ## What UX is not …
 

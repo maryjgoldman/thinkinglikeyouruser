@@ -1,8 +1,8 @@
-# Making a design
+# Planning your interface
 
-Thinking like your user and applying that thinking to an interface design.
+Use what you learned about your users to plan how your interface will look and work before you write code.
 
-## Before making a design: Choosing a tool
+## Before planning your interface: Choosing a tool
 
 There are two main trade-offs when choosing a tool to make a design. The first is time: the more realistic a design feels, the longer it takes to create. The second is user perception. Lower-fidelity designs often elicit more candid feedback because users feel the concept is still rough and easy to change. Conversely, if users think you spent a significant amount of time on a design, they may hesitate to tell you it does not work for them.
 
@@ -14,7 +14,7 @@ For your first design, choose tools you already know. These might include presen
 
 Paper prototypes are another historically popular low-fidelity medium, which typically have a quick, scribbled look. Some designers prefer paper prototypes because tactile work can boost brainstorming. However, others find it inconvenient that they cannot be saved or shared digitally without scanning them first. Choose whichever medium works best for you.
 
-## Make multiple designs
+## Brainstorm several ideas
 
 Your first idea is rarely your best idea. Although it can be hard to look past an initial concept, forcing yourself to explore alternatives will help you come to the strongest solution. Ideally, collaborate with others and spend at least twice as much time developing alternate ideas as you did on the original design. You may find it useful to leverage established interface pattern libraries for scientific software, such as [STRUDEL](https://strudel.science/), which features design best practices and reusable software components.
 
