@@ -1,12 +1,12 @@
 # Researching your users
 
-While you can do your best to imagine how to think like your user, nothing substitutes for researching your user to better understand them. You can research your users to understand their needs and use cases, how they use a feature, or how they might use a future feature.
+While you can do your best to imagine how to think like your user, nothing substitutes for researching your users to better understand them. It can help you understand their needs and goals, how they use a feature, or how they might use a future feature.
 
-There are a number of easy and quick methods to research your users including methods you can do without talking to your users and methods you do by talking to them. While it might be intimidating, ultimately the richest, most useful feedback comes from actually talking with your users.&#x20;
+There are many easy and quick ways to research your users, both without talking to them and by talking to them. While it might be intimidating, ultimately the richest, most useful feedback comes from actually talking with your users.&#x20;
 
 Additionally, keep an eye out for chance opportunities to research your users. While you might think you have little interaction with your users, most developers have more than they expect.
 
-When researching your users, keep in mind who you are interacting with and how they might differ from your target user. For instance, someone who is eager to talk to you and give feedback may have more time than your target user. Or if you are looking at analytics from folks who are already using your site, it will not give you insight into how to onboard new users.
+When researching your users, keep in mind who you are interacting with and how they might differ from your target user. For instance, someone who is eager to talk to you and give feedback may have more time than your target user. Or if you are looking at usage metrics from folks who already use your tool, the metrics will not tell you how to guide new users the first time they use it.
 
 ### [Researching your users without talking to them](researching-your-users-without-talking-to-them.md)
 
@@ -16,7 +16,7 @@ When researching your users, keep in mind who you are interacting with and how t
 
 ### Record and document
 
-If you talked to a user, write down everything you can remember immediately afterward. Document where you were, when, who the person was, and what they said or general impressions. Remember to keep identities anonymous, especially if you made a recording. For all methods, write down what you observed, your thoughts, and your conclusions. Documenting this is important since your memory is not infallible and it is useful to have as a reference when making your designs and communicating about them.
+If you talked to a user, write down everything you can remember immediately afterward. Document where you were, when, who the person was, and what they said or general impressions. Remember to keep identities anonymous, especially if you made a recording. Whatever you try, write down what you observed, your thoughts, and your conclusions. Documenting this is important since your memory is not perfect and it is useful to have as a reference when planning your interface and talking about it with others.
 
 Remember that while your user will give you ideas of how to enhance your tool, you should not necessarily do what they ask. It is common that a requested feature is actually a workaround for some other part of the tool that is poorly designed. Take time to truly understand why they are asking for a feature to help you to decide if you should develop it or not.&#x20;
 
@@ -26,7 +26,7 @@ It is important to weigh your findings in the context of other project prioritie
 
 #### Navigating out-of-scope & uncomfortable feedback
 
-Inevitably you will hear uncomfortable feedback from your users. Sometimes you want to implement a great feature, but it is out of scope for your tool and/or your funding source. Maybe you learn of a feature or design that you know would make the interface more usable, but there is simply no funding to develop it. Maybe you learn from your users that a cherished feature is not something they use at all, or worse, the main goal of your tool is not something that they need. Maybe they're using your tool for something completely different than what it was intended for. These scenarios are, unfortunately, common and it can be difficult to hear.
+At some point, you will hear uncomfortable feedback from your users. Sometimes you want to implement a great feature, but it is out of scope for your tool and/or your funding source. Maybe you learn of a feature or change that you know would make the interface more usable, but there is simply no funding to develop it. Maybe you learn from your users that a cherished feature is not something they use at all, or worse, the main goal of your tool is not something that they need. Maybe they're using your tool for something completely different than what it was intended for. These scenarios are, unfortunately, common and it can be difficult to hear.
 
 In these situations, remember that something is better than nothing. Even if you're improving the interface for a small number of users, you are still improving the interface. Where possible, spend time on the parts your users actually use. This kind of feedback can also help you to target a different audience or adjust your value proposition statement. Finally, keep track of all feedback since it can be used to help write future grants that may be more in line with users' needs. Feedback that is out of scope can help drive future new tools or collaborations and funders appreciate concrete evidence that a proposed new tool is something scientists want.
 

@@ -12,7 +12,7 @@ Use it to center your UX work and refer back to it regularly as you work through
 
 Who will use this tool? While you may think that saying 'Everyone!' is a good way to make it more accessible, it is almost impossible to make something truly universal for everyone. In fact, the more specific your answer is, the easier it will be for you to create a design that really works for your target users.
 
-If you are designing a tool for more than one type of user, list out who each of your users are. Pick one, or at most two, types of users who you are going to focus on for this round of design. Add more users you will support as you continue to develop your tool. Focusing on just a few users will ensure you will serve some users very well and you will likely serve your other users well enough.&#x20;
+If you are designing a tool for more than one type of user, list out who each of your users are. Pick one, or at most two, types of users who you are going to focus on for this project. Add more users you will support as you continue to develop your tool. Focusing on just a few users will ensure you will serve some users very well and you will likely serve your other users well enough.&#x20;
 
 Take a look at the questions below and write out some of your answers in a document that you can reference later.&#x20;
 

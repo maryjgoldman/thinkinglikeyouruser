@@ -6,15 +6,15 @@ Remember that users are generally happy to talk to you. The tool you are buildin
 
 * They will be cautious to not offend you. They sympathize with the effort needed to build a tool and so will not want to outright say what they really think. This means that they may consciously or unconsciously lie to you to not hurt your feelings.
 * Their memory is biased. This means they don't remember things exactly as they happened. They may feel like they are always spending time doing a task, when really they don't spend that much time doing it. It is best to always ask about the last time they did a task instead of asking about the task generally.
-* It is useful to ask not only about your tool but also about what they do now without your tool or even with your competitors. This will help you to understand their pain points in general.
-* Don't ask users if they like your idea, design, etc. Users will inevitably say they do, even if they wouldn't use your tool in real life.
-* Don't ask leading questions. If you ask 'Would you rather use the old version or this improved version of the website?' users will inevitably say they want the new version when really they would prefer the older version. Asking non-leading questions is a skill that can take some time to develop.
+* It is useful to ask not only about your tool but also about what they do now without your tool or even with your competitors. This will help you to understand what frustrates them in general.
+* Don't ask users if they like your ideas. Users will almost always say they do, even if they wouldn't use your tool in real life.
+* Don't ask leading questions. If you ask 'Would you rather use the old version or this improved version of the website?' users will almost always say they want the new version when really they would prefer the older version. Asking non-leading questions is a skill that can take some time to develop.
 * Ask open-ended questions. To get the most out of the interview, focus on questions that cannot be answered with only a 'yes' or 'no'. If you find most of your questions are yes/no questions, a [survey](researching-your-users-without-talking-to-them.md#surveys) may be a better option.
 * Note the language and terminology they use when talking about the data, tool, etc. Developers often have different words for data and concepts than the users of a tool. For instance, developers might call it metadata, while users call it clinical data. Note the terminology they use so that you can use it in your tool's UI.
 * While you can talk about your tool and what it does, postpone this as far into the conversation as you can. You can talk about your tool abstractly at first and then in more detail later on in the conversation. This will help prevent biasing your feedback.&#x20;
 * Remember that if they ask for a feature, your job is to understand why they are asking for the feature and what they're hoping to accomplish with it. While you may end up implementing the feature they request, you may also end up realizing that their issue could be better solved with a different feature that they haven't requested.
 
-## Methods to talk to your users
+## Ways to talk to your users
 
 ### Talk to folks in the hall and collaborators
 
@@ -30,7 +30,7 @@ In addition to talking to users at your own poster, you can also go to posters o
 
 ### Meet with users
 
-This is a great method for understanding users’ mental models and running new designs by them. This is typically called 'interviewing' users but the term 'interview' can deter both the interviewer and the interviewee. It's better to think of this as meeting with users and asking them a few questions.&#x20;
+This is a great way to understand users’ mental models and to show them new interface ideas. A mental model is how a user thinks your tool works, which may be different from how it actually works. Meeting with users is typically called 'interviewing' users, but the term 'interview' can sound intimidating to both the interviewer and the interviewee. It's better to think of this as meeting with users and asking them a few questions.&#x20;
 
 I recommend asking to meet for an hour, but even as little as 20 min can be helpful if you think that's all you can get or is all the time you have.
 
@@ -40,9 +40,9 @@ Don't worry about getting a lot of folks to talk to. Talking to even one person 
 AI note (August 2026): AI can help you transcribe a Zoom meeting afterwards, but ensure that you are using a model that isn't learning from your data so that you preserve user confidentiality.&#x20;
 {% endhint %}
 
-Watching users use the tool or a design can give you important feedback on not only minor things such as colors, button placement, etc, but also on big things like their thought process and their workflow.
+Watching users use the tool or a plan for a new interface can give you important feedback on not only minor things such as colors, button placement, etc., but also on big things like their thought process and their workflow.
 
-* The best way to test something is to give them an example task that is representative of a use case they might have, and then watch them use the design.
+* The best way to test your tool or a plan is to give users an example task that is similar to something they would do as part of their work, and then watch them use it.
 * As difficult as it might be, do not tell them what to do. Remember that you will not be alongside your future users to tell them how to accomplish a task. If they get stuck, the best thing you can do is to be quiet and say things like, 'I know it feels like you are doing something wrong, but you are helping me to understand how to design this better.'
 * It may be very painful to watch someone use the interface and not be able to help them. If they have been stuck for a few minutes or if it is one of the first tasks (and hence if they don't make it through this they won't make it to any of the other testing), you can offer a small hint. Otherwise, refrain from helping them.
 * Memorize a few sentences like 'tell me more about that' to get folks to start talking again in a way that doesn't bias your user if they get quiet.

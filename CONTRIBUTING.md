@@ -29,9 +29,9 @@ For small fixes like typos or broken links, feel free to open a pull request dir
 
 Before you suggest new content, it helps to know what the guide is and isn't trying to be (see [Before you begin](docs/before-you-begin.md)):
 
-* **Quick, practical methods.** Things a busy developer can do with little time, few resources, and little training.
+* **Quick, practical techniques.** Things a busy developer can do with little time, few resources, and little training.
 * **Mostly GUI tools.** UX applies to APIs, CLIs, and documentation too, but the guide focuses on graphical interfaces.
-* **Not comprehensive.** We'd rather cover a few methods well than every method briefly. Linking out to good resources is often better than adding a new section.
+* **Not comprehensive.** We'd rather cover a few techniques well than every technique briefly. Linking out to good resources is often better than adding a new section.
 
 ## Style guide
 

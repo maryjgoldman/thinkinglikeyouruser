@@ -1,6 +1,6 @@
 # Evaluating your tool
 
-Now that you have thought about your user, you can adopt their perspective as you evaluate the tool as it exists today. Especially consider the user's initial experience with the tool, as it is critical for usability yet often the most challenging to get right. While the methods below are particularly effective and engaging when done collaboratively, you can also perform them on your own.
+Now that you have thought about your user, you can adopt their perspective as you evaluate the tool as it exists today. Especially consider the user's initial experience with the tool, as it is critical for usability yet often the most challenging to get right. While the techniques below are particularly effective and engaging when done collaboratively, you can also perform them on your own.
 
 ## Content overview
 
@@ -12,13 +12,13 @@ Heuristic evaluation involves assessing a tool against standard design best prac
 
 ## Competitive analysis
 
-Analyzing other interfaces can reveal helpful design conventions and inspire ways to improve your existing design. Adhere to established norms unless you have a compelling reason to depart from them.
+Analyzing other interfaces can reveal helpful design conventions and inspire ways to improve your existing interface. Adhere to established norms unless you have a compelling reason to depart from them.
 
 ### Three types of tools to evaluate
 
 **1. Direct competitors or similar tools:** Evaluating tools that are similar to yours helps you gather design ideas and identify opportunities to improve upon existing solutions in your field.
 
-**2. Domain-specific tools:** Reviewing tools in your specific field helps you understand standard paradigms and conventions—both scientific and in general.&#x20;
+**2. Domain-specific tools:** Reviewing tools in your field helps you learn what your users expect, both from scientific tools and from software in general.&#x20;
 
 **3. Analogous tools outside of science:** Examining tools that share core functional concepts (such as searching, mapping, or editing) can help you think creatively and discover novel ways to guide users and structure information.
 

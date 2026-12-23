@@ -16,7 +16,7 @@ Some arguments that may help you to make your case:
 
 ### Publish papers and present at conferences
 
-The good thing about UX not being widely practiced in scientific software is that your UX work is innovative. Consider publishing a use case, even if it's only a preprint. Publishing is a great way to help your manager to see the benefit of UX, show value to funding agencies, and advance your own career.&#x20;
+The good thing about UX not being widely practiced in scientific software is that your UX work is innovative. Consider publishing a case study, even if it's only a preprint. Publishing is a great way to help your manager to see the benefit of UX, show value to funding agencies, and advance your own career.&#x20;
 
 Some example papers that have been published include:
 
@@ -57,7 +57,7 @@ In the end it's less expensive and takes less time to do it right from the begin
 Writing mini case studies is a great way to keep track of what you've done, for your manager, your funding agency, and also for yourself. For each project, write down:
 
 * **Starting point:** what your tool was like before.
-* **What you did:** the method you used and the changes you made.
+* **What you did:** the technique you used and the changes you made.
 * **How you shared it:** who you told, and when.
 * **Outcome:** what changed, and any metrics that show the impact.
 * **What you learned:** reflections on the project and anything that surprised you or that you would do differently next time.

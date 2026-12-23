@@ -14,7 +14,7 @@ If so, _Thinking Like Your User_ is for you.
 
 ## What is User Experience Design (UX)?
 
-User Experience Design (UX) is a mindset where you consider the perspective of your users (i.e. think like your user) when developing a tool. It is also a set of practices and methods to help you achieve and center this mindset.
+User Experience Design (UX) is a mindset where you consider the perspective of your users (i.e. think like your user) when developing a tool. It is also a set of practices to help you achieve and center this mindset.
 
 Ideally, you would have this mindset from the beginning of development, including the initial conception, but it can be applied anytime during the development process, including after it has been released.
 
@@ -22,7 +22,7 @@ There is no one agreed-upon definition of UX, but a useful one is: UX is design 
 
 ## Why UX?
 
-UX is a research-backed method to improve the usability of software, including scientific software. In traditional software spaces, UX is a well-recognized, core engineering practice, complete with university-level degrees, teams/departments within companies, career ladders, and more. [UX is proven to reduce development time, reduce user support needs, reduce needed documentation, and get more users.](https://frankspillers.com/making-a-strong-business-case-for-the-roi-of-ux-infographic/)&#x20;
+UX is a research-backed approach to improving the usability of software, including scientific software. In traditional software spaces, UX is a well-recognized, core engineering practice, complete with university-level degrees, teams/departments within companies, career ladders, and more. [UX is proven to reduce development time, reduce user support needs, reduce needed documentation, and get more users.](https://frankspillers.com/making-a-strong-business-case-for-the-roi-of-ux-infographic/)&#x20;
 
 ## Key components of UX
 

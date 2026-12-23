@@ -2,7 +2,7 @@
 
 ## Remember that you're not alone
 
-While it may feel like you're the only person who cares about usability in your group, you are not alone. Other people, both at your organization and in the wider community, have your same interests and concerns. Finding, creating, or joining these communities will help you to feel less isolated and to grow your skills. Crucially, these people can also help you with many of the methods mentioned in _Thinking Like Your User_, such as brainstorming designs. The UX community is welcoming, with many folks outside your organization who would be happy to work with you and provide feedback.
+While it may feel like you're the only person who cares about usability in your group, you are not alone. Other people, both at your organization and in the wider community, have your same interests and concerns. Finding, creating, or joining these communities will help you to feel less isolated and to grow your skills. Crucially, these people can also help you with many of the techniques in _Thinking Like Your User_, such as brainstorming ideas. The UX community is welcoming, with many folks outside your organization who would be happy to work with you and provide feedback.
 
 ### Find like-minded folks at your organization
 

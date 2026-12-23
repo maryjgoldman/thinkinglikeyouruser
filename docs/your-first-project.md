@@ -66,11 +66,11 @@ Now build what you planned. It's normal for the plan to change once you start co
 
 ### Front page redesign
 
-**Starting point:** I started working on a new tool where the home page was a block of text with no call to action. The data input section, which is where the user would begin to use the tool, was halfway down the screen.&#x20;
+**Starting point:** I started working on a new tool where the home page was a block of text without a "call to action," a clear button or link that shows users where to start. The data input section, which is where the user would begin to use the tool, was halfway down the screen.&#x20;
 
-**What I did:** I used [basic visual design and design systems](evaluating-your-tool.md#basic-visual-design-and-design-systems). I focused on rearranging what was already on the screen, with almost no new text or buttons. I moved the data input section up and added some header text to draw attention to it. I also added some visual hierarchy using headers. There was a lot more that I could have proposed, but I kept the refinements simple and easy to understand.
+**What I did:** I used [basic visual design and design systems](evaluating-your-tool.md#basic-visual-design-and-design-systems). I focused on rearranging what was already on the screen, with almost no new text or buttons. I moved the data input section higher on the page and added a heading to draw attention to it. I also added headings to divide the page into sections and show which parts were most important. There was a lot more that I could have proposed, but I kept the refinements simple and easy to understand.
 
-**How I shared it:** I did not ask permission and did the design quickly. I presented it to the group as a single image as part of a larger meeting. Later the team decided to implement it as is.
+**How I shared it:** I did not ask permission and planned the new interface quickly. I presented it to the group as a single image as part of a larger meeting. Later the team decided to implement it as is.
 
 **Outcome:** I didn't have metrics set up when I did this project, but metrics you could imagine measuring are a) how many users who go to the front page upload data, especially for new users, or b) how long is it between users arriving and uploading data.
 
